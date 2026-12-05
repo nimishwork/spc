@@ -1,16 +1,13 @@
 PRACTICAL FILE: STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
-=============================================================
-
 Name        : Nimish Jamwal
 Roll No.    : 2610990096
 Course      : B.E. (CSE), 1st Semester
-Batch       : 2026
+Batch       : 2026,G10
 Submitted to: Mr. Sunil Gupta, Mentor, CSE
 Institute   : Chitkara University, Punjab, India
 
-=============================================================
 AIM OF EACH PRACTICAL
-=============================================================
+
 
 Practical 1: Install C compiler and run "Hello, World!"
 Aim: Set up GCC (or Code::Blocks), compile the first program and run it.
@@ -132,6 +129,3 @@ Practical 30: Menu-driven string functions
 Aim: Build a menu program that uses strlen, strcat, strcpy, strcmp and a custom string reverse.
 What I learned: Using <string.h>, a do-while menu loop, and that strrev() is not part of standard C so it needs to be written by hand.
 
-=============================================================
-END OF FILE
-=============================================================
