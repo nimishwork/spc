@@ -1,0 +1,1 @@
+Aim: To write a C program that displays "Hello, World!" on the screen.

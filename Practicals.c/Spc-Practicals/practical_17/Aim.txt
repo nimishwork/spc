@@ -1,0 +1,1 @@
+Aim: To print a multiplication table using nested loops.

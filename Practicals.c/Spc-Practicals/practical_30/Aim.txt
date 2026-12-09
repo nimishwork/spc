@@ -1,0 +1,1 @@
+Aim: To demonstrate string length, concatenation, copying, comparison, and reversal.

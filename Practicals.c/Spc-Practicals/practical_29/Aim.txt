@@ -1,0 +1,1 @@
+Aim: To store employee details and calculate average scores using an array of structures.

@@ -1,0 +1,1 @@
+Aim: To demonstrate constants, global and local variables, data types, and scope.

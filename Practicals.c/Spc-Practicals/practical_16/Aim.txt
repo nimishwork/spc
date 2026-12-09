@@ -1,0 +1,1 @@
+Aim: To print right-angled and aligned star patterns using nested loops.

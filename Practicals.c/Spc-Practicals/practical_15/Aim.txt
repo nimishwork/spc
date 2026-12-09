@@ -1,0 +1,1 @@
+Aim: To identify a vowel or consonant and determine whether a number is positive, negative, or zero.

@@ -1,0 +1,1 @@
+Aim: To write a C program that displays a greeting using printf().

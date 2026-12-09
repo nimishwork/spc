@@ -1,0 +1,1 @@
+Aim: To calculate a factorial, check for a prime number, and swap values using pointers.

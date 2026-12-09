@@ -1,0 +1,1 @@
+Aim: To add two distances represented in feet and inches using a structure.

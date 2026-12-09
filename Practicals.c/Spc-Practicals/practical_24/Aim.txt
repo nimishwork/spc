@@ -1,0 +1,1 @@
+Aim: To multiply two matrices using two-dimensional arrays.

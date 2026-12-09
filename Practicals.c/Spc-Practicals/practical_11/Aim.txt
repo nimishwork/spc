@@ -1,0 +1,1 @@
+Aim: To calculate the sum of the first n natural numbers using a while loop.

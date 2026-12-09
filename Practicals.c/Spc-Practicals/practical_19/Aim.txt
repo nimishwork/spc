@@ -1,0 +1,1 @@
+Aim: To find and count prime numbers within a given range using functions.

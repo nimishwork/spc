@@ -1,0 +1,1 @@
+Aim: To store and display student records using a structure.

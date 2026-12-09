@@ -1,0 +1,1 @@
+Aim: To count and reverse the digits of an integer.

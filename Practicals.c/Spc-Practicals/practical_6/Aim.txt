@@ -1,0 +1,1 @@
+Aim: To examine C data types, their sizes, and arithmetic operations.

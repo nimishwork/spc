@@ -1,0 +1,1 @@
+Aim: To process student marks with arrays and add two matrices.

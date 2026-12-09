@@ -1,0 +1,1 @@
+Aim: To demonstrate the auto, register, static, and extern storage classes.

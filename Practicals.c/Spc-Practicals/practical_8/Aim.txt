@@ -1,0 +1,1 @@
+Aim: To find the largest of three numbers and demonstrate type casting.

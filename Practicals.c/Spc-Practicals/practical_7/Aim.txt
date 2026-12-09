@@ -1,0 +1,1 @@
+Aim: To demonstrate arithmetic, relational, logical, assignment, increment, and bitwise operators.
